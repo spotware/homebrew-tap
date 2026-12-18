@@ -18,14 +18,14 @@ class CtraderCli < Formula
 
   on_linux do
     on_arm do
-      url "https://getctrader.spotware.com/cli/homebrew/ctrader-cli-5.9.0-linux-arm64.tar.gz"
-      version "5.9.0"
-      sha256 "67b0153f79a59fe6fa00fddfd1d0df8183c2e43f39efa5f9a63f37df3ce267b8"
+      url "https://getctrader.spotware.com/cli/homebrew/ctrader-cli-5.12.1-linux-arm64.tar.gz"
+      version "5.12.1"
+      sha256 "216481068f3abcd79a71db7555c35381350a7b22015587ad4b2d02ffcde18f8c"
     end
     on_intel do
-      url "https://getctrader.spotware.com/cli/homebrew/ctrader-cli-5.9.0-linux-x64.tar.gz"
-      version "5.9.0"
-      sha256 "da0f5fb0c58980be9143fafca9839de784084b6e323321d9e03e5c3e64bec562"
+      url "https://getctrader.spotware.com/cli/homebrew/ctrader-cli-5.12.1-linux-x64.tar.gz"
+      version "5.12.1"
+      sha256 "9c4d91e5d6ab10f0165b9e28ddb68dfb9c90a6091b7a9938f3c3327c33debeca"
     end
   end
 
